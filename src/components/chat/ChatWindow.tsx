@@ -66,14 +66,6 @@ const ChatComponent: React.FC<ChatComponentProps> = ({ roomId, userId }) => {
 
       throw new Error('Failed to fetch messages');
     },
-    // onSuccess: (data) => {
-    //   console.log(`Loaded ${data.length} messages from database`);
-    //   setCustomError('');
-    // },
-    // onError: (error) => {
-    //   console.error('Failed to load messages:', error);
-    //   setCustomError('Failed to load messages. Please check if your backend is running.');
-    // },
     staleTime: 30000,
     refetchOnWindowFocus: true,
     retry: 3,
